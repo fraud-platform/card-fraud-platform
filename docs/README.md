@@ -100,7 +100,7 @@ Local runtime/deployment patterns and release-readiness guidance.
 
 Runbooks, observability, troubleshooting, and security operations.
 
-- _No published topic file yet._
+- [Local storage and messaging migration](06-operations/infrastructure-migration.md)
 
 ### `07-reference` - Reference
 

@@ -4,7 +4,7 @@ Runbooks, observability, troubleshooting, and security operations.
 
 ## Published Files
 
-- _No published topic file yet._
+- [Local storage and messaging migration](infrastructure-migration.md)
 
 ## Naming Rules
 
